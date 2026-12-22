@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.3](https://github.com/pagopa/emd-notifier-sender/compare/v1.5.2...v1.5.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump the non-major-updates group across 1 directory with 8 updates ([#128](https://github.com/pagopa/emd-notifier-sender/issues/128)) ([b50fb5f](https://github.com/pagopa/emd-notifier-sender/commit/b50fb5fd33d94dd7c010fcb0d046e448d9ccc85b))
+
 ## [1.5.2](https://github.com/pagopa/emd-notifier-sender/compare/v1.5.1...v1.5.2) (2026-11-24)
 
 
