@@ -435,13 +435,6 @@
       "sha256": "93v018pZ1n32o57HU4whs-mXGSWt6Bqtv1y6lP8mOr8="
     },
     {
-      "id": "org.hdrhistogram:HdrHistogram:jar:2.2.2",
-      "artifactId": "HdrHistogram",
-      "groupId": "org.hdrhistogram",
-      "version": "2.2.2",
-      "sha256": "ItHUMWxOwTpotVnpjIJW1pBxWTcx2pYTZkD4ZPoU-tg="
-    },
-    {
       "id": "org.springframework.boot:spring-boot-starter-validation:jar:4.2.1",
       "artifactId": "spring-boot-starter-validation",
       "groupId": "org.springframework.boot",
@@ -559,13 +552,6 @@
       "groupId": "at.yawk.lz4",
       "version": "1.11.2",
       "sha256": "inRYZXk46baSIk24OqxFjBOr16Wat1w9Owi9IjOmRqI="
-    },
-    {
-      "id": "org.xerial.snappy:snappy-java:jar:1.1.10.7",
-      "artifactId": "snappy-java",
-      "groupId": "org.xerial.snappy",
-      "version": "1.1.10.7",
-      "sha256": "THZss_hVQV7nNLI5KUmgtvEqYIeTNKdFGN6vYnDTLjY="
     },
     {
       "id": "com.azure.spring:spring-cloud-azure-starter-data-cosmos:jar:7.5.0",
@@ -1443,18 +1429,18 @@
       "sha256": "ooQffPgRnBkw9AkWAZ4Y1_cE4f2KWui4Ay1elM_9xD8="
     },
     {
-      "id": "org.mock-server:mockserver-client-java:jar:7.1.0",
+      "id": "org.mock-server:mockserver-client-java:jar:9.4.1",
       "artifactId": "mockserver-client-java",
       "groupId": "org.mock-server",
-      "version": "7.1.0",
-      "sha256": "mcOy94yZmNiw0O1Ab1BHsj9oDyw86-dsbxwk-zMQRFA="
+      "version": "9.4.1",
+      "sha256": "5dk-zI7ox5AY6XjOl6vKtE89Lya3BBW7mhzJ226U0Kk="
     },
     {
-      "id": "org.mock-server:mockserver-core:jar:7.1.0",
+      "id": "org.mock-server:mockserver-core:jar:9.4.1",
       "artifactId": "mockserver-core",
       "groupId": "org.mock-server",
-      "version": "7.1.0",
-      "sha256": "6q4_5zOCixQtA6fs7-mRuq-TTfVj7vJzukvQTCT8334="
+      "version": "9.4.1",
+      "sha256": "XMXgXnZkvN80Eeyix0my04XjRd27MLXhHuIAcpjGV0w="
     },
     {
       "id": "com.lmax:disruptor:jar:4.0.0",
@@ -1653,25 +1639,46 @@
       "sha256": "VyTWoPJ9uQ1Fr4hPRSC85YHynuviGEDQfK4itnC7jrs="
     },
     {
-      "id": "org.bouncycastle:bcpkix-jdk18on:jar:1.84",
+      "id": "org.bouncycastle:bcpkix-jdk18on:jar:1.87",
       "artifactId": "bcpkix-jdk18on",
       "groupId": "org.bouncycastle",
-      "version": "1.84",
-      "sha256": "yH8W7Z5exhvJQVHp82RqxE5QzUSBIc6ENn-kt-x-wbs="
+      "version": "1.87",
+      "sha256": "pEviZg1y7YhnM3K4zC1TolparycSL7gD7ZPwcUdTaqE="
     },
     {
-      "id": "org.bouncycastle:bcutil-jdk18on:jar:1.84",
+      "id": "org.bouncycastle:bcutil-jdk18on:jar:1.87",
       "artifactId": "bcutil-jdk18on",
       "groupId": "org.bouncycastle",
-      "version": "1.84",
-      "sha256": "s3ThaWNCH7nPsBzCDXrY_S-LgYjj7vDsColl4kX3YZo="
+      "version": "1.87",
+      "sha256": "r0bdOBVT_cRmzQwY-L8hRMfby3M37uPhbKsV6WYT3fA="
     },
     {
-      "id": "com.nimbusds:nimbus-jose-jwt:jar:10.9.1",
+      "id": "com.nimbusds:nimbus-jose-jwt:jar:10.10",
       "artifactId": "nimbus-jose-jwt",
       "groupId": "com.nimbusds",
-      "version": "10.9.1",
-      "sha256": "MxUuqD7FDSJwb9rzsHrLzXFvmmjtyr3XxNAoQ8vc3PY="
+      "version": "10.10",
+      "sha256": "Dt0vuqt54T-H0UXQIfhaXFmVaytrXnYcDWZMh_lM2hU="
+    },
+    {
+      "id": "commons-beanutils:commons-beanutils:jar:1.11.0",
+      "artifactId": "commons-beanutils",
+      "groupId": "commons-beanutils",
+      "version": "1.11.0",
+      "sha256": "nkS6aOyaPyEob6Kou7ADtzXA9pEBu0MUS3n0-KqnRwk="
+    },
+    {
+      "id": "commons-collections:commons-collections:jar:3.2.2",
+      "artifactId": "commons-collections",
+      "groupId": "commons-collections",
+      "version": "3.2.2",
+      "sha256": "7urpF5FxRKaKdB1MDf9mqlxcX9hVk_8he87T_Iyng7g="
+    },
+    {
+      "id": "org.hdrhistogram:HdrHistogram:jar:2.2.2",
+      "artifactId": "HdrHistogram",
+      "groupId": "org.hdrhistogram",
+      "version": "2.2.2",
+      "sha256": "ItHUMWxOwTpotVnpjIJW1pBxWTcx2pYTZkD4ZPoU-tg="
     },
     {
       "id": "com.fasterxml.jackson.core:jackson-core:jar:2.21.9",
@@ -1695,25 +1702,32 @@
       "sha256": "eive2CrKllt6NrIuGLP1StuDVlJ_gIJXyGxc65SaiFM="
     },
     {
-      "id": "net.javacrumbs.json-unit:json-unit-core:jar:5.1.2",
+      "id": "com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.21.9",
+      "artifactId": "jackson-dataformat-yaml",
+      "groupId": "com.fasterxml.jackson.dataformat",
+      "version": "2.21.9",
+      "sha256": "Vw0E6ukXsUccaVDM3uf30XewHpB-1juIkoyKLqmsO3I="
+    },
+    {
+      "id": "net.javacrumbs.json-unit:json-unit-core:jar:6.4.1",
       "artifactId": "json-unit-core",
       "groupId": "net.javacrumbs.json-unit",
-      "version": "5.1.2",
-      "sha256": "GEYH7-bTFBUPKwNzovmj9AwgcVlNlI_crWcVtN13TWY="
+      "version": "6.4.1",
+      "sha256": "YuvXzYzubnAc-S22L05Jckk5OsZnajIlq2oNzBlsjGc="
     },
     {
-      "id": "com.networknt:json-schema-validator:jar:3.0.4",
+      "id": "com.networknt:json-schema-validator:jar:3.0.9",
       "artifactId": "json-schema-validator",
       "groupId": "com.networknt",
-      "version": "3.0.4",
-      "sha256": "_2wk9cuIsBkQnuak54k45xPw_f6FWKxlvJgDQ8BfhgU="
+      "version": "3.0.9",
+      "sha256": "aiqrIca2T0_4rMY6B0XXED4iSLc4XKjNGpW8zQ5_1h0="
     },
     {
-      "id": "com.ethlo.time:itu:jar:1.14.0",
+      "id": "com.ethlo.time:itu:jar:1.17.0",
       "artifactId": "itu",
       "groupId": "com.ethlo.time",
-      "version": "1.14.0",
-      "sha256": "XPQKsMx3goqyuHWx8-zXHIKV13IZM0dqvC4I_dzqFko="
+      "version": "1.17.0",
+      "sha256": "kUFaRl3QOa2vmK96TATJ_g194UV_jIDtjYblN0DzKtI="
     },
     {
       "id": "tools.jackson.dataformat:jackson-dataformat-yaml:jar:3.1.9",
@@ -1728,6 +1742,48 @@
       "groupId": "org.snakeyaml",
       "version": "3.0.1",
       "sha256": "C2OMiAYRIhXgLljpXL2emmnUvVQJkfR1U9BTkZmUzJQ="
+    },
+    {
+      "id": "com.github.java-json-tools:json-patch:jar:1.13",
+      "artifactId": "json-patch",
+      "groupId": "com.github.java-json-tools",
+      "version": "1.13",
+      "sha256": "H3lNJWlltT7zfnC1VQXi7QDdwBhNROLo4f3OWjysx94="
+    },
+    {
+      "id": "com.github.java-json-tools:msg-simple:jar:1.2",
+      "artifactId": "msg-simple",
+      "groupId": "com.github.java-json-tools",
+      "version": "1.2",
+      "sha256": "vvQRG5k6Wz5hSNj1hWIczqwqGInNvDREixFjLg2Kmo8="
+    },
+    {
+      "id": "com.github.java-json-tools:btf:jar:1.3",
+      "artifactId": "btf",
+      "groupId": "com.github.java-json-tools",
+      "version": "1.3",
+      "sha256": "Z8PkYutQgH9OCl9N7jBLvxfNmGpC7l6wsvTJv2TRMNk="
+    },
+    {
+      "id": "com.github.java-json-tools:jackson-coreutils:jar:2.0",
+      "artifactId": "jackson-coreutils",
+      "groupId": "com.github.java-json-tools",
+      "version": "2.0",
+      "sha256": "FrOqvTqeslZV3aQz41-b2cfBqnmRQncC9fEfAAgT27A="
+    },
+    {
+      "id": "com.graphql-java:graphql-java:jar:26.2",
+      "artifactId": "graphql-java",
+      "groupId": "com.graphql-java",
+      "version": "26.2",
+      "sha256": "tgWnlO8vsWDyWNQGlYCWCQRFGIemEhOJjRqXZMZalVM="
+    },
+    {
+      "id": "com.graphql-java:java-dataloader:jar:6.0.0",
+      "artifactId": "java-dataloader",
+      "groupId": "com.graphql-java",
+      "version": "6.0.0",
+      "sha256": "HJ7wWDCDgTEsNQ-UPRhcnkUbDu4KyrdLe4D8T1ZiVQE="
     },
     {
       "id": "com.sun.xml.bind:jaxb-impl:jar:4.0.9",
@@ -1779,11 +1835,39 @@
       "sha256": "eKXXMvvXFeLRC9cVDS-AMLrlcmf4qsxciPZCy2wuXT8="
     },
     {
-      "id": "io.github.classgraph:classgraph:jar:4.8.184",
+      "id": "com.google.code.findbugs:jsr305:jar:3.0.2",
+      "artifactId": "jsr305",
+      "groupId": "com.google.code.findbugs",
+      "version": "3.0.2",
+      "sha256": "dmrSoHg_JoeWLIrXTO7MOKKLn3Ki0IXuQ4t4E-ko0Mc="
+    },
+    {
+      "id": "io.github.classgraph:classgraph:jar:5.0.2",
       "artifactId": "classgraph",
       "groupId": "io.github.classgraph",
-      "version": "4.8.184",
-      "sha256": "blZOKc7JWjkiaKYJ8JBx1WGZOD2QascOkXU6eZjRo-g="
+      "version": "5.0.2",
+      "sha256": "rBAhbdgxIW0LE9Ts6ppBsAQ7K6mVpgPShGxbtvy8qaY="
+    },
+    {
+      "id": "io.github.classgraph:classgraph-classpath:jar:5.0.2",
+      "artifactId": "classgraph-classpath",
+      "groupId": "io.github.classgraph",
+      "version": "5.0.2",
+      "sha256": "Q0bWkiGAk7K0qeobhP0yAeZoP94UstT52GBwXRUOW7w="
+    },
+    {
+      "id": "io.github.classgraph:classgraph-vfs:jar:5.0.2",
+      "artifactId": "classgraph-vfs",
+      "groupId": "io.github.classgraph",
+      "version": "5.0.2",
+      "sha256": "-d8Zv-jbfsy6sXnq62cu5Ycjg0cce11CPO6FnA-DYQw="
+    },
+    {
+      "id": "io.github.classgraph:classgraph-base:jar:5.0.2",
+      "artifactId": "classgraph-base",
+      "groupId": "io.github.classgraph",
+      "version": "5.0.2",
+      "sha256": "oTwXnK6PgQkc4eFrtfCxrdUUkU_hyMa4GyrAG3nUeSs="
     },
     {
       "id": "io.prometheus:prometheus-metrics-core:jar:1.10.0",
@@ -1847,6 +1931,13 @@
       "groupId": "io.prometheus",
       "version": "1.10.0",
       "sha256": "fzrvvgEFL5k-S3_e4uTBF3DDR6SDhdfP0Tw2t8R1008="
+    },
+    {
+      "id": "org.xerial.snappy:snappy-java:jar:1.1.10.12",
+      "artifactId": "snappy-java",
+      "groupId": "org.xerial.snappy",
+      "version": "1.1.10.12",
+      "sha256": "HAPOd7Py6SbCWpUmEuNyQE2AvIjGyAUr7elkgE-r1zI="
     },
     {
       "id": "io.opentelemetry:opentelemetry-api:jar:1.68.0",
@@ -1933,11 +2024,11 @@
       "sha256": "oq8kfsTbbriUfhjiPgQz5IcafF0KQOH5Lkbt5Urh3v4="
     },
     {
-      "id": "com.google.guava:guava:jar:33.6.0-jre",
+      "id": "com.google.guava:guava:jar:33.8.0-jre",
       "artifactId": "guava",
       "groupId": "com.google.guava",
-      "version": "33.6.0-jre",
-      "sha256": "3Fc-H8pP1UVPSl_T19ot8DACh2pBdbr8FKlZgN13E7M="
+      "version": "33.8.0-jre",
+      "sha256": "l7eew_LApjE6DC31HOGr34kH5lMYA0Z7ge_Kr5mzUWE="
     },
     {
       "id": "com.google.guava:failureaccess:jar:1.0.3",
@@ -1954,11 +2045,11 @@
       "sha256": "s3KgN9QjCqV_vv_e8w_WEj-cDC24XQrO0AyRuXTzP5k="
     },
     {
-      "id": "com.google.errorprone:error_prone_annotations:jar:2.47.0",
+      "id": "com.google.errorprone:error_prone_annotations:jar:2.52.0",
       "artifactId": "error_prone_annotations",
       "groupId": "com.google.errorprone",
-      "version": "2.47.0",
-      "sha256": "U2S8byLnLpgZXkBqWNO6HAn_oR3qBylZLLhw3C3kBW0="
+      "version": "2.52.0",
+      "sha256": "JIIrJGotoyQAb8WhyUCx0s-c1xblMBVcOf6mldWrAcQ="
     },
     {
       "id": "com.google.j2objc:j2objc-annotations:jar:3.1",
