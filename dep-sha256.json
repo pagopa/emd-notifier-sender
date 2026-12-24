@@ -491,18 +491,18 @@
       "sha256": "hzVvwy-7AfjP_YJigavk8Gd9lkPH4pEt4RsReJpDqmI="
     },
     {
-      "id": "org.springframework.cloud:spring-cloud-starter-stream-kafka:jar:5.0.2",
+      "id": "org.springframework.cloud:spring-cloud-starter-stream-kafka:jar:5.1.1",
       "artifactId": "spring-cloud-starter-stream-kafka",
       "groupId": "org.springframework.cloud",
-      "version": "5.0.2",
-      "sha256": "yOE1JeDgDJA5gYNT6Jpw85NKzsyhML6nkYQl4moOXbI="
+      "version": "5.1.1",
+      "sha256": "y7MRRssLd_IPZx1jyA_1Yegudcq-_ib1c1dGzWk-yGs="
     },
     {
-      "id": "org.springframework.cloud:spring-cloud-stream-binder-kafka:jar:5.0.2",
+      "id": "org.springframework.cloud:spring-cloud-stream-binder-kafka:jar:5.1.1",
       "artifactId": "spring-cloud-stream-binder-kafka",
       "groupId": "org.springframework.cloud",
-      "version": "5.0.2",
-      "sha256": "zg6Yd01pfJ93BI1nNXAJvPbKzk_XSBPdjGUzAAmGtts="
+      "version": "5.1.1",
+      "sha256": "wZ357hRolD1k4RwRSVh07eQPUHGtjQUhMFJ17tOWlGs="
     },
     {
       "id": "tools.jackson.core:jackson-core:jar:3.1.9",
@@ -512,11 +512,11 @@
       "sha256": "3G4NhTQVeVraV4dHSK-bvkisINQC-NMnNoVp-hcy3bY="
     },
     {
-      "id": "org.springframework.cloud:spring-cloud-stream-binder-kafka-core:jar:5.0.2",
+      "id": "org.springframework.cloud:spring-cloud-stream-binder-kafka-core:jar:5.1.1",
       "artifactId": "spring-cloud-stream-binder-kafka-core",
       "groupId": "org.springframework.cloud",
-      "version": "5.0.2",
-      "sha256": "GDo9mFRbjDRDGDMbNJBGcy9oU71IWyYLLH21kSGdAq8="
+      "version": "5.1.1",
+      "sha256": "Py9VQaMQGaOM1W_nPHAgq9LHnqxrRzPhlYUoBcYnkec="
     },
     {
       "id": "org.springframework.boot:spring-boot-kafka:jar:4.2.1",
@@ -813,11 +813,11 @@
       "sha256": "4EulGVvNVV3JVlD3zGFNFR5LzVLSmhC4qiGX86uJq5s="
     },
     {
-      "id": "org.springframework.cloud:spring-cloud-stream-test-support:jar:5.0.2",
+      "id": "org.springframework.cloud:spring-cloud-stream-test-support:jar:5.1.1",
       "artifactId": "spring-cloud-stream-test-support",
       "groupId": "org.springframework.cloud",
-      "version": "5.0.2",
-      "sha256": "0hORdDHJCy_R_nG7vgDUrmyAitiXMo-UGE15etPefL4="
+      "version": "5.1.1",
+      "sha256": "azdD8xzXKEo_TP0QvH3Unk-3R9fc2fqdjUEdDEYMWmg="
     },
     {
       "id": "org.springframework.integration:spring-integration-test:jar:7.2.1",
@@ -862,11 +862,11 @@
       "sha256": "lDX5TCBgFDOAyKg1N_tlyj6TIS2NYBl9TITLVrHgzpU="
     },
     {
-      "id": "org.springframework.cloud:spring-cloud-stream:jar:5.0.2",
+      "id": "org.springframework.cloud:spring-cloud-stream:jar:5.1.1",
       "artifactId": "spring-cloud-stream",
       "groupId": "org.springframework.cloud",
-      "version": "5.0.2",
-      "sha256": "WQqK6lzyBnRmXq1WtYMKX8ZioQax-ypNlzjoMlcXu5I="
+      "version": "5.1.1",
+      "sha256": "mxaXXMrzX_ywkaFdRtJW3sRzlSs0p9LRoEvqh5LRjbM="
     },
     {
       "id": "org.springframework.boot:spring-boot-integration:jar:4.2.1",
@@ -890,11 +890,11 @@
       "sha256": "sBoC-1NcUZQ_mU3NFrL2wENvRu5s8ip4MRG6wDlz-nM="
     },
     {
-      "id": "org.springframework.cloud:spring-cloud-function-context:jar:5.0.3",
+      "id": "org.springframework.cloud:spring-cloud-function-context:jar:5.1.1",
       "artifactId": "spring-cloud-function-context",
       "groupId": "org.springframework.cloud",
-      "version": "5.0.3",
-      "sha256": "NbPwIrfJYTKJ04X2xLlOLEPQbNzUBvu-YxDutqfqsy4="
+      "version": "5.1.1",
+      "sha256": "rZfoRWcBESg5X7Jdzcok_IoS3aXVekwyUyFaAvH3XsE="
     },
     {
       "id": "org.springframework.boot:spring-boot-restclient:jar:4.2.1",
@@ -918,11 +918,11 @@
       "sha256": "UuiKcM_Qb__BKeHvwygN_hWG29z_y4GpdVsvtfTJjjE="
     },
     {
-      "id": "org.springframework.cloud:spring-cloud-function-core:jar:5.0.3",
+      "id": "org.springframework.cloud:spring-cloud-function-core:jar:5.1.1",
       "artifactId": "spring-cloud-function-core",
       "groupId": "org.springframework.cloud",
-      "version": "5.0.3",
-      "sha256": "g00fz1qK-pwZBdDiYXtURuGx7abPM3dBipCSAFjnyAs="
+      "version": "5.1.1",
+      "sha256": "ThFfXSwFIQDn_1FOxtekBydLWO30SFEQZlxP2KPDI1I="
     },
     {
       "id": "tools.jackson.datatype:jackson-datatype-joda:jar:3.1.9",
@@ -1205,11 +1205,11 @@
       "sha256": "Bw118mH-TFuCAlCDZnFffy1GYPiMjvfm01deSMloO2Y="
     },
     {
-      "id": "com.squareup.okhttp3:okhttp:jar:4.12.0",
+      "id": "com.squareup.okhttp3:okhttp:jar:4.12.1",
       "artifactId": "okhttp",
       "groupId": "com.squareup.okhttp3",
-      "version": "4.12.0",
-      "sha256": "sQUAgbFLt6On5VpNPvAbXc-rxFO0VzpPwBl2cZHV9OA="
+      "version": "4.12.1",
+      "sha256": "hnBvIBccWBZ7SsykamakA51reSdUO17ZRLcxHDy1LeA="
     },
     {
       "id": "com.squareup.okio:okio:jar:3.6.0",
@@ -1261,11 +1261,11 @@
       "sha256": "b86GfUwkySqLZMlmMX06wdS3h6AOGqbSt2sc7dOgwII="
     },
     {
-      "id": "com.squareup.okhttp3:mockwebserver:jar:4.12.0",
+      "id": "com.squareup.okhttp3:mockwebserver:jar:4.12.1",
       "artifactId": "mockwebserver",
       "groupId": "com.squareup.okhttp3",
-      "version": "4.12.0",
-      "sha256": "Z4RnNof0rI8hZ5udS8fNtG4aHOG-nTEzs2vt5Zp0FWE="
+      "version": "4.12.1",
+      "sha256": "rSbMlOPnSXJEGZrO_UYfzuQ52DRIHcbDVHpGjQ5gsn4="
     },
     {
       "id": "junit:junit:jar:4.13.2",
@@ -1282,53 +1282,53 @@
       "sha256": "t4o6gWkvQhzAH8F97ZpF6ftvOUnHEvjsTQHaa4wGvG4="
     },
     {
-      "id": "org.springframework.cloud:spring-cloud-starter-openfeign:jar:5.0.2",
+      "id": "org.springframework.cloud:spring-cloud-starter-openfeign:jar:5.1.1",
       "artifactId": "spring-cloud-starter-openfeign",
       "groupId": "org.springframework.cloud",
-      "version": "5.0.2",
-      "sha256": "wqwlpJwh4ubjSdRhJEj2N19gIWzVm6g-Y3WxZqJdRIU="
+      "version": "5.1.1",
+      "sha256": "0a-fTCMgNZNxt8hPX5uYXlnvR7T_JmUERtmNByUBF4Q="
     },
     {
-      "id": "org.springframework.cloud:spring-cloud-starter:jar:5.0.2",
+      "id": "org.springframework.cloud:spring-cloud-starter:jar:5.1.1",
       "artifactId": "spring-cloud-starter",
       "groupId": "org.springframework.cloud",
-      "version": "5.0.2",
-      "sha256": "dWi4ztQGm8BVr1K1RVsgYJJAGkTcvU-J1voA-J3xzBg="
+      "version": "5.1.1",
+      "sha256": "QFpfZkusYrggQNdC9fQOeFCjfbUa0EeFk6rwsYdEMBI="
     },
     {
-      "id": "org.springframework.cloud:spring-cloud-context:jar:5.0.2",
+      "id": "org.springframework.cloud:spring-cloud-context:jar:5.1.1",
       "artifactId": "spring-cloud-context",
       "groupId": "org.springframework.cloud",
-      "version": "5.0.2",
-      "sha256": "iXLkZ35RHcUYKA0ToW0aPm4-1O6R5kPT8MZmdvYHj3U="
+      "version": "5.1.1",
+      "sha256": "JUcaazfvlszSA_WMv4Q_uKD81RZNXYzclbtu1tuKFgI="
     },
     {
-      "id": "org.bouncycastle:bcprov-jdk18on:jar:1.81.1",
+      "id": "org.bouncycastle:bcprov-jdk18on:jar:1.86",
       "artifactId": "bcprov-jdk18on",
       "groupId": "org.bouncycastle",
-      "version": "1.81.1",
-      "sha256": "4c0pG_OFp8eRpvkxkr7VbQEqa_a9uXLC3-2qld4u0pg="
+      "version": "1.86",
+      "sha256": "KvGQswDLsLNeJIzPX0oGtgcgMK6z2nqY7HOr5bTLNx8="
     },
     {
-      "id": "org.springframework.cloud:spring-cloud-openfeign-core:jar:5.0.2",
+      "id": "org.springframework.cloud:spring-cloud-openfeign-core:jar:5.1.1",
       "artifactId": "spring-cloud-openfeign-core",
       "groupId": "org.springframework.cloud",
-      "version": "5.0.2",
-      "sha256": "q0Wxc55_5LVoS6MtZFkZwBnPc7MdAEYoK-L6Y3CVmMo="
+      "version": "5.1.1",
+      "sha256": "PL4ia04KE-wUptFBCjA6DTpQHLQ6CvoamzGvL6s_oZo="
     },
     {
-      "id": "io.github.openfeign:feign-form-spring:jar:13.6.1",
+      "id": "io.github.openfeign:feign-form-spring:jar:13.17",
       "artifactId": "feign-form-spring",
       "groupId": "io.github.openfeign",
-      "version": "13.6.1",
-      "sha256": "MBoRM12UAywtD_vzAyM1yfkxCPMJpQNkSJmEMCp-e8E="
+      "version": "13.17",
+      "sha256": "_TU38lJ-HiBkPhkqlUDZ2MxojAxpNQqIG0MuEQTpafY="
     },
     {
-      "id": "io.github.openfeign:feign-form:jar:13.6.1",
+      "id": "io.github.openfeign:feign-form:jar:13.17",
       "artifactId": "feign-form",
       "groupId": "io.github.openfeign",
-      "version": "13.6.1",
-      "sha256": "BruR8OO9LB1ErRaSbukyvEai65PIjkrh71isea0Km-k="
+      "version": "13.17",
+      "sha256": "bf1LD6hDgTXnKwDCmHuZgmcD1o3s0rvnX3xEctnIW10="
     },
     {
       "id": "commons-fileupload:commons-fileupload:jar:1.6.0",
@@ -1338,11 +1338,11 @@
       "sha256": "k4MnLJNWmv6r7bFpI6lKbcilvXovn4O_Mmr07mhDRik="
     },
     {
-      "id": "org.springframework.cloud:spring-cloud-commons:jar:5.0.2",
+      "id": "org.springframework.cloud:spring-cloud-commons:jar:5.1.1",
       "artifactId": "spring-cloud-commons",
       "groupId": "org.springframework.cloud",
-      "version": "5.0.2",
-      "sha256": "aXPnWwnXzLmFZuTpgPYAzZj_zcdtGf2CLpPHwhZv-kk="
+      "version": "5.1.1",
+      "sha256": "E0MeSI8mXKe7H7Gr_-aCbGq_6Qd5VtUc4Zg2TVsLrzU="
     },
     {
       "id": "org.springframework.security:spring-security-crypto:jar:7.2.1",
@@ -1352,18 +1352,18 @@
       "sha256": "Eh0_KZRK7wIjMnTft5HQKpYZE_x_i83jdmiHR9VlaQE="
     },
     {
-      "id": "io.github.openfeign:feign-core:jar:13.6.1",
+      "id": "io.github.openfeign:feign-core:jar:13.17",
       "artifactId": "feign-core",
       "groupId": "io.github.openfeign",
-      "version": "13.6.1",
-      "sha256": "W2F7Jafpnh7TnbBdv_WE67Zs6QC1Q080ZTYMTacA2yM="
+      "version": "13.17",
+      "sha256": "vg-grlStPGOWK6kKgwCDKvmE_cSTa2lvZ3AVMEGeIH8="
     },
     {
-      "id": "io.github.openfeign:feign-slf4j:jar:13.6.1",
+      "id": "io.github.openfeign:feign-slf4j:jar:13.17",
       "artifactId": "feign-slf4j",
       "groupId": "io.github.openfeign",
-      "version": "13.6.1",
-      "sha256": "ZQe2-aKifMTMiN8LlN65_6dU6JW7ZtAqYlf4Yjl2MYU="
+      "version": "13.17",
+      "sha256": "Wd1CV5rkDnDWBpIvIq1NVyU-it6DTb9XCuIwR_fDi4E="
     },
     {
       "id": "org.testcontainers:junit-jupiter:jar:1.21.4",
@@ -1653,18 +1653,18 @@
       "sha256": "VyTWoPJ9uQ1Fr4hPRSC85YHynuviGEDQfK4itnC7jrs="
     },
     {
-      "id": "org.bouncycastle:bcpkix-jdk18on:jar:1.84",
+      "id": "org.bouncycastle:bcpkix-jdk18on:jar:1.86",
       "artifactId": "bcpkix-jdk18on",
       "groupId": "org.bouncycastle",
-      "version": "1.84",
-      "sha256": "yH8W7Z5exhvJQVHp82RqxE5QzUSBIc6ENn-kt-x-wbs="
+      "version": "1.86",
+      "sha256": "jYtBpLFJva6NMx8FmleIcJVNHj_yn4Jpqes-4Zp-Tvc="
     },
     {
-      "id": "org.bouncycastle:bcutil-jdk18on:jar:1.84",
+      "id": "org.bouncycastle:bcutil-jdk18on:jar:1.86",
       "artifactId": "bcutil-jdk18on",
       "groupId": "org.bouncycastle",
-      "version": "1.84",
-      "sha256": "s3ThaWNCH7nPsBzCDXrY_S-LgYjj7vDsColl4kX3YZo="
+      "version": "1.86",
+      "sha256": "HCaOFfeFqvseRnDY1uX4VvaUdelsFi2tzR_5s1DpE58="
     },
     {
       "id": "com.nimbusds:nimbus-jose-jwt:jar:10.9.1",
