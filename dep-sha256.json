@@ -568,39 +568,39 @@
       "sha256": "THZss_hVQV7nNLI5KUmgtvEqYIeTNKdFGN6vYnDTLjY="
     },
     {
-      "id": "com.azure.spring:spring-cloud-azure-starter-data-cosmos:jar:7.5.0",
+      "id": "com.azure.spring:spring-cloud-azure-starter-data-cosmos:jar:7.6.0",
       "artifactId": "spring-cloud-azure-starter-data-cosmos",
       "groupId": "com.azure.spring",
-      "version": "7.5.0",
-      "sha256": "fO5ieR18o8uRsJyHXtyyTYAzoxv3eALU4VKalctNz4g="
+      "version": "7.6.0",
+      "sha256": "hTiiOYq0MaZSmo66pc2_UEq89r2oDg6hONs0lOQ4WP0="
     },
     {
-      "id": "com.azure.spring:spring-cloud-azure-starter:jar:7.5.0",
+      "id": "com.azure.spring:spring-cloud-azure-starter:jar:7.6.0",
       "artifactId": "spring-cloud-azure-starter",
       "groupId": "com.azure.spring",
-      "version": "7.5.0",
-      "sha256": "mZ5HTjSMwOejSNBIoGigtchqX_GrhUExuYKfWqd2Zrc="
+      "version": "7.6.0",
+      "sha256": "JqjDpfKp5Ef5xa9lOYHwJdKQIolF1Z3_iixKCky8Nyg="
     },
     {
-      "id": "com.azure.spring:spring-cloud-azure-autoconfigure:jar:7.5.0",
+      "id": "com.azure.spring:spring-cloud-azure-autoconfigure:jar:7.6.0",
       "artifactId": "spring-cloud-azure-autoconfigure",
       "groupId": "com.azure.spring",
-      "version": "7.5.0",
-      "sha256": "etvW1aziagAKJ66dgSz_gKiTFGGKUzDs3vPePvdAr-E="
+      "version": "7.6.0",
+      "sha256": "A-qi1jYn6cA78VNX7YO_m_33nlSpRwxO2967D4hHT9A="
     },
     {
-      "id": "com.azure.spring:spring-cloud-azure-service:jar:7.5.0",
+      "id": "com.azure.spring:spring-cloud-azure-service:jar:7.6.0",
       "artifactId": "spring-cloud-azure-service",
       "groupId": "com.azure.spring",
-      "version": "7.5.0",
-      "sha256": "qowPFLilc9z0TV95XGiv_ppYxsa_Mse82VSsX5Boa7E="
+      "version": "7.6.0",
+      "sha256": "MYa-7Xmx3TLXo5Z8MhzNsyY0jd_06pGVS4s11SOO2bU="
     },
     {
-      "id": "com.azure.spring:spring-cloud-azure-core:jar:7.5.0",
+      "id": "com.azure.spring:spring-cloud-azure-core:jar:7.6.0",
       "artifactId": "spring-cloud-azure-core",
       "groupId": "com.azure.spring",
-      "version": "7.5.0",
-      "sha256": "LWCVqUoiET3a8gXEPoSMuD1q3rKWMbqlPcmvCLp4Y3E="
+      "version": "7.6.0",
+      "sha256": "7dCSko7PvMN5kHMNgvUZIjiuwj9EQsjjHqFY6RTDDEg="
     },
     {
       "id": "com.azure:azure-identity:jar:1.19.0",
@@ -666,11 +666,11 @@
       "sha256": "lGNUtN9xxQM0m-o4flW8nyuKJ-lztyN_sn6hN21y_yI="
     },
     {
-      "id": "com.azure:azure-spring-data-cosmos:jar:7.5.0",
+      "id": "com.azure:azure-spring-data-cosmos:jar:7.6.0",
       "artifactId": "azure-spring-data-cosmos",
       "groupId": "com.azure",
-      "version": "7.5.0",
-      "sha256": "lp7mjRaktxquZSi5yu4f6lFycLP7Y82jUTpAGFK-e6c="
+      "version": "7.6.0",
+      "sha256": "sQ5UPN6AHoi_AviLAko-kvAJj3UEQ8LQzShLUno79as="
     },
     {
       "id": "org.springframework:spring-beans:jar:7.1.1",
